@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PacticeProject</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+  <body>
+    <header>
+        <nav class="navbar bg-body-tertiary">
+            <div class="container-fluid">
+              <form class="d-flex" role="search">
+                <input class="form-control me-2" id="input-value" type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-success" onclick="search(event)" type="submit">Search</button>
+              </form>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="row product-container d-flex justify-content-lg-around">
+            <div class=" row item-container col-8 d-flex justify-content-center " id="item-container">
+
+            </div>
+            <div class="cart-container col-3" id="cart-container">
+            <h3 class="text-dark">TotalCart:<span id="count"></span> </h3>
+               <div class="serial row p-2">
+                    <div class="sl col-2 ">
+                        <h4>sl</h4>
+                    </div>
+                    <div class="img col-5 "> 
+                        <h4>img</h4>
+                    </div>
+                    <div class="name col-5">
+                        <h4>Name</h4>
+                    </div>
+                </div>
+                <div class="cart-item">
+                    
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="detailsModal" tabindex="-1" aria-labelledby="detailsModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-m modal-dialog-scrollable">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="detailsModalLabel"><span id="dink-name"></span></h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center" id="modal-body">
+             
+            </div>
+          </div>
+        </div>
+      </div>
+      
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="app.js" ></script>
+</body>
+</html>

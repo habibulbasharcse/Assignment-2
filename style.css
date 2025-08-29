@@ -1,0 +1,19 @@
+
+
+.cart-container{
+    text-align: center;
+}
+.serial {
+    border: 1px solid gray;
+    box-shadow: 3px 3px 6px gray;
+    border-radius: 4px;
+}
+.img-in-cart {
+    width: 80px;
+    border-radius: 50px;
+}
+.single-product {
+    border: 1px solid gray;
+    margin:5px;
+    border-radius: 5px;
+}
